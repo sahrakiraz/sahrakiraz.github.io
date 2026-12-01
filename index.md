@@ -1,15 +1,15 @@
 ---
-title: YOUR NAME
+title: Sahra Kiraz
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Sahra Kiraz 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub](https://github.com/sahrakiraz) · [LinkedIn](https://www.linkedin.com/in/sahra-kiraz) · sahra.kiraz06@gmail.com
 
 ---
 
@@ -25,11 +25,8 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
 | 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab07-stacks-queues) |
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab09-sorting) |
+| 9 | Sorting | Selection, insertion, merge and quick sort |  |
 
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
-
----
 
 ## 📈 Big-O cheat sheet (what I learned)
 
@@ -51,5 +48,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 ---
 
 ## 💡 My favorite lab
-
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+Lab 8 was my favorite because it helped me to understand the topic more efficiently and i fully understand searching and hashing methods. Lab 6 was the hardest because it took more effort.
