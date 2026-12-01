@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/sahrakiraz) · [LinkedIn](https://teams.cloud.microsoft/l/message/19:213813c0-1450-4863-a0ce-d53fa35edfe0_d2db83c6-1690-486a-b941-cbfcbfa583df@unq.gbl.spaces/1796126054153?context=%7B%22contextType%22%3A%22chat%22%7D) · sahra.kiraz06@gmail.com
+📫 [GitHub](https://github.com/sahrakiraz) · [LinkedIn](https://www.linkedin.com/in/sahra-kiraz-a6057938b?utm_source=share_via&utm_content=profile&utm_medium=member_ios) · sahra.kiraz06@gmail.com
 
 ---
 
